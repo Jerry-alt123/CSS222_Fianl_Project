@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CampusBites</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="nav-logo">CampusBites</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Food Spots</a>
+        <a href="videos.html">Recipes & Videos</a>
+        <a href="tips.html">Budget Tips</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="content-box">
+    <h1>Contact CampusBites</h1>
+    <p class="section-subtitle">
+      Restaurant owner? Student with a favorite cheap spot or recipe? Send it to us.
+    </p>
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+    <form action="https://www.w3schools.com/action_page.php"
+          method="post" target="hidden_iframe"
+          onsubmit="handleFormSubmit();">
+
+      <label for="name">Name</label>
+      <input id="name" type="text" name="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit" class="btn-primary thin">Send message</button>
+    </form>
+
+    <p id="formStatus" class="section-subtitle" style="margin-top:16px;"></p>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 CampusBites</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
